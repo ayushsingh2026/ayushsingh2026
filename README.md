@@ -15,7 +15,7 @@
 
 - 🤝 I’m looking for help with **System Design and Cloud Deployment**
 
-- 👨‍💻 All of my projects are available at [http://localhost:5173/#](http://localhost:5173/#)
+- 👨‍💻 All of my projects are available at [https://ayush-portfolio-three-ecru.vercel.app/](http://localhost:5173/#)
 
 - 💬 Ask me about **JavaScript, React, Node.js, Express.js, MongoDB, REST APIs**
 
